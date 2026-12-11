@@ -1,28 +1,28 @@
-# Raccoon in your terminal. Written by the release workflow for 0.0.1-beta.1; do not edit by hand.
+# Raccoon in your terminal. Written by the release workflow for 0.0.1-beta.2; do not edit by hand.
 class Raccoon < Formula
   desc "Raccoon in your terminal: sessions that run on your computer, in your project"
   homepage "https://raccoonai.tech"
-  version "0.0.1-beta.1"
+  version "0.0.1-beta.2"
 
   on_macos do
     on_arm do
-      url "https://releases.raccoonai.tech/0.0.1-beta.1/darwin-arm64/raccoon", using: :nounzip
-      sha256 "135e88bcea8a1cf9e12357a945c0ea00d32b648fde10ecb4b40af81261555a6d"
+      url "https://releases.raccoonai.tech/0.0.1-beta.2/darwin-arm64/raccoon", using: :nounzip
+      sha256 "8dd38024daa26427f52ea177ca9c5fd11f21fc4d52c1662aa983bc9c640651a2"
     end
     on_intel do
-      url "https://releases.raccoonai.tech/0.0.1-beta.1/darwin-x64/raccoon", using: :nounzip
-      sha256 "01dd49ce018b8ff09f260c5acfe0bd8e4097c48faa2282ee601c222aaedfc23c"
+      url "https://releases.raccoonai.tech/0.0.1-beta.2/darwin-x64/raccoon", using: :nounzip
+      sha256 "7971507f2176504d33a2bb03095dec8ddb8532f99e439234eaefbc1cbcd95d54"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://releases.raccoonai.tech/0.0.1-beta.1/linux-arm64/raccoon", using: :nounzip
-      sha256 "99ce78913fbc045779b612d020aacb60a56a8e9873ff2384ed378882b82269e8"
+      url "https://releases.raccoonai.tech/0.0.1-beta.2/linux-arm64/raccoon", using: :nounzip
+      sha256 "5c3165da209e611150898793377bbcc872fb88521d54c9a45e74a8363ffeae27"
     end
     on_intel do
-      url "https://releases.raccoonai.tech/0.0.1-beta.1/linux-x64/raccoon", using: :nounzip
-      sha256 "e68279094020b56ecc2d6fdff997327b1fdc54c89a0aa7f9a29f53ba93a9df11"
+      url "https://releases.raccoonai.tech/0.0.1-beta.2/linux-x64/raccoon", using: :nounzip
+      sha256 "ab9f770dbe8e1b49e8f2164b89759e6e0e23d0b9c92f935fc05bcb0505b7aa8d"
     end
   end
 
