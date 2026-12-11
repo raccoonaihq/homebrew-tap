@@ -32,7 +32,8 @@ class Raccoon < Formula
   end
 
   def install
-    bin.install "raccoon"
+    # Homebrew names the download after the last part of the address that looks like a file name, which is the version
+    bin.install Dir["*"].first => "raccoon"
   end
 
   test do
